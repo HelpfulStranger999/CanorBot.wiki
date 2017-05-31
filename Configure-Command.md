@@ -23,8 +23,8 @@ This command lists your current settings.
 
 This command allows users to configure the settings for the server
 
-** Requires parameter *mod role id***  
-** Requires parameter *request streams role id***  
+__ Requires parameter *mod role id***  
+__ Requires parameter *request streams role id***  
 * Optional parameter *user limit - *Default 10*  
 * Optional parameter *queue limit - *Default 1048576* **MAX 1048576**  
 
